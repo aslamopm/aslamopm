@@ -11,7 +11,7 @@ Solar physicist at the University of Glasgow, working on the magnetic evolution 
 - Aslam et al. 2024, *Photospheric signatures of CME onset*, MNRAS 534, 444
 - Aslam et al. 2025, *The Source of the 2017 Cosmic-ray Half-year Modulation Event*, ApJ 981, 174
 - MacTaggart, Williams & Aslam 2025, *The Magnetic Topology of AR13664 Leading to Its First Halo CME*, JGR Space Physics 130, e2024JA033462
-- Williams et al. 2026, *Topologically Derived Time Series for Flare Forecasting II: XGBoost Model*, ApJ 999, 87
+- Williams et al. 2026, *Investigating the Efficacy of Topologically Derived Time Series for Flare Forecasting. II. XGBoost Model*, ApJ 999, 87
 
 Full list: [ORCID](https://orcid.org/0000-0001-9521-3874) · [University of Glasgow eprints](https://eprints.gla.ac.uk/view/author/75768.html)
 
