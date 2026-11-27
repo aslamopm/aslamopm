@@ -5,7 +5,7 @@ Solar physicist at the University of Glasgow, working on the magnetic evolution 
 **Research areas**
 - Magnetic topology, helicity and energy injection in solar active regions (SDO/HMI, ARTop)
 - Flare and CME forecasting and forecast verification
-- Heliopsheric modulation and space weather
+- Heliospheric modulation and space weather
 
 **Selected publications**
 - Aslam et al. 2024, *Photospheric signatures of CME onset*, MNRAS 534, 444
